@@ -1149,3 +1149,7 @@
   transform: translateY(-1px);
 }
 
+
+@media (max-width: 768px) {
+  #titlebar-btn-back, #titlebar-btn-auth { min-width: 44px; min-height: 44px; }
+}
