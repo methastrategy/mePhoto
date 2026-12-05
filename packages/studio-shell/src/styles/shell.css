@@ -1151,5 +1151,6 @@
 
 
 @media (max-width: 768px) {
+  .studio-titlebar { min-height: 46px; }
   #titlebar-btn-back, #titlebar-btn-auth { min-width: 44px; min-height: 44px; }
 }
