@@ -9,12 +9,12 @@
   <p>
     [![Status](https://img.shields.io/badge/Status-Active%20v1.0.4-10b981?style=for-the-badge)](https://mecrafts.vercel.app/mephoto/)
     <a href="https://mecrafts.vercel.app/mephoto/"><img src="https://img.shields.io/badge/Web%20Studio-Open%20App-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Studio" /></a>
-    <a href="https://github.com/methastrategy/meCraft"><img src="https://img.shields.io/badge/Monorepo-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Monorepo" /></a>
+    <a href="https://github.com/methastrategy/meCraft"><img src="https://img.shields.io/badge/Portal-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Portal" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge" alt="MIT License" /></a>
   </p>
 </div>
 
-> **Active Production Studio:** Available on Web ([https://mecrafts.vercel.app/mephoto/](https://mecrafts.vercel.app/mephoto/)) and Windows (`mephoto.exe` via [meCraft Releases](https://github.com/methastrategy/meCraft/releases)).
+> **Active Production Studio:** Available on Web ([https://mecrafts.vercel.app/mephoto/](https://mecrafts.vercel.app/mephoto/)) and Windows (`mephoto.exe` via [meApp Releases](https://github.com/methastrategy/meCraft/releases)).
 
 ---
 
@@ -36,24 +36,24 @@
 
 - **Supported Formats:** `RAW` · `DNG` · `PSD` · `PNG` · `JPG` · `WEBP`
 - **Privacy Standard:** 100% In-Device RAM Execution — zero cloud uploads, zero telemetry.
-- **Repository Mirror:** [`methastrategy/mePhoto`](https://github.com/methastrategy/mePhoto) (synced from [`methastrategy/meCraft`](https://github.com/methastrategy/meCraft/tree/main/apps/mephoto))
+- **Source repository:** [mePhoto](https://github.com/methastrategy/mePhoto).
 
 ---
 
 ## 🛠️ Build & Development
 
-This studio shares workspace packages (`@mecraft/core-bridge`, `@mecraft/ui-tokens`, `@mecraft/studio-shell`) from the main **meCraft** monorepo. To install dependencies and run locally, clone the monorepo:
+This repository includes the shared workspace packages. Install dependencies from the repository root:
 
 ```bash
-git clone https://github.com/methastrategy/meCraft.git
-cd meCraft
+git clone https://github.com/methastrategy/mePhoto.git
+cd mePhoto
 npm install
 
 # Run Web Dev Server
-npm run dev --workspace=@mecraft/mephoto
+npm run dev
 
 # Typecheck
-npm run typecheck --workspace=@mecraft/mephoto
+npm run typecheck
 ```
 
 ---
