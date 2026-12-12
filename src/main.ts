@@ -1153,7 +1153,7 @@ class MePhotoStudio {
           <div style="font-size: 13px; color: var(--text-secondary); margin-bottom: 16px;">CamScanner-Grade Document Restoration & Photo Lab</div>
           <div style="font-size: 12px; color: var(--text-faint); line-height: 1.6;">
             Powered by 4-Point Homography Perspective Rectification, Otsu Adaptive Binarization, and Offline Client-Side OCR.
-            <br>Built upon the unified <strong>meApp Shared Studio Shell</strong>.
+            <br>Built upon the unified <strong>meApps Shared Studio Shell</strong>.
             <br><span style="color: #10b981; font-weight: 600;">🛡️ 100% In-Device RAM Privacy Guaranteed.</span>
           </div>
         </div>
